@@ -1,0 +1,18 @@
+{
+  "name": "firecrawl-alexandria-waterfall",
+  "version": "0.1.0",
+  "description": "Zero-waste B2B decision-maker enrichment and public legal-notice discovery using Firecrawl and Alexandria.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "fc-waterfall": "./src/cli.ts"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "demo": "node src/cli.ts demo",
+    "plan": "node src/cli.ts plan"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
